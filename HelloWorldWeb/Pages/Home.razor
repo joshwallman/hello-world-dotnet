@@ -1,0 +1,12 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, @(string.IsNullOrEmpty(name) ? "World" : name)!</h1>
+
+<label>What is your name?</label>
+<input @bind="name" @bind:event="oninput" placeholder="Enter your name" />
+
+@code {
+    private string name = "";
+}
